@@ -1,3 +1,3 @@
 # Shri-ai
-Shri-ai owner by jay
+Shri-ai
 hello ji 
